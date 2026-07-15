@@ -30,10 +30,13 @@
         <a class="navbar-brand" href="#">
           <img
             src="logoo.jpeg"
-            alt="ecociclismo"
+            alt="Logotipo do Ecociclismo"
             height="40"
             class="d-inline-block align-middle me-2"
             id="logoImg"
+            data-bs-toggle="modal"
+            data-bs-target="#imageModal"
+            style="cursor: pointer"
           />
           Eco<span style="color: #f9a825">ciclismo</span>
         </a>
@@ -233,9 +236,10 @@
                     font-style: italic;
                   "
                 >
-                  "A bicicleta é a extensão da nossa vontade de cuidar do mundo.
+                  "A bicicleta é a extensão da nossa vontade de cuidar da Natureza.
                   Cada pedalada é uma escolha pela vida."
                 </p>
+
                 <div
                   style="
                     display: flex;
@@ -261,7 +265,7 @@
                   <div>
                     <div style="font-weight: 700">Francisco Pereira</div>
                     <div style="font-size: 0.8rem; opacity: 0.7">
-                      Fundador · Ecociclismo do Pedal
+                      Fundador · Ecociclismo
                     </div>
                   </div>
                 </div>
@@ -317,6 +321,74 @@
         </div>
       </div>
     </section>
+    <div
+                style="
+                  background: linear-gradient(135deg, #1a4d1a, #2e7d32);
+                  padding: 40px 32px;
+                  color: #fff;
+                "
+              >
+                <i
+                  class="fas fa-quote-left"
+                  style="font-size: 2rem; opacity: 0.3; margin-bottom: 8px"
+                ></i>
+                <p
+                  style="
+                    font-size: 1.2rem;
+                    font-weight: 300;
+                    line-height: 1.7;
+                    font-style: italic;
+                  "
+                >
+                  "Respire fundo, pedale forte e deixe a natureza renovar suas energias."
+                </p>
+
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                    margin-top: 16px;
+                  "
+                >
+                  <div
+                    style="
+                      width: 48px;
+                      height: 48px;
+                      border-radius: 50%;
+                      background: rgba(255, 255, 255, 0.15);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 1.4rem;
+                    "
+                  >
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div>
+                    <div style="font-weight: 700">Marcelo</div>
+                    <div style="font-size: 0.8rem; opacity: 0.7">
+                      Membro · Ecociclismo
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 24px 28px; background: #fff">
+                <div style="display: flex; gap: 20px; flex-wrap: wrap">
+                  <div>
+                   
+                    
+                    
+                    
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ===== EVENTO ===== -->
     <section id="evento">
@@ -346,9 +418,12 @@
                   </div>
                   <h3>🌿 Ecociclismo</h3>
                   <div class="event-meta">
-                    <span><i class="fas fa-calendar-alt"></i> Junho, 2027</span>
-                    <span><i class="fas fa-clock"></i> 07:00 – </span>
-                    <span><i class="fas fa-map-pin"></i> Curaalinhos, PI</span>
+                    <span
+                      ><i class="fas fa-calendar-alt"></i> 15 de Junho,
+                      2027</span
+                    >
+                    <span><i class="fas fa-clock"></i> 07:00 – 12:00</span>
+                    <span><i class="fas fa-map-pin"></i> Curralinhos, PI</span>
                     <span
                       ><i class="fas fa-route"></i> 25 km · Nível moderado</span
                     >
@@ -570,14 +645,21 @@
         <div class="row g-3 fade-up" style="transition-delay: 0.1s">
           <div class="col-4 col-sm-6 col-md-4 col-lg-3">
             <div class="participant-card">
-              <img src="membro2.jpeg" alt="Ana Costa" class="avatar" />
+              <img
+                src="membro2.jpeg"
+                alt="Francisco Pereira - NenBIK"
+                class="avatar"
+              />
               <div class="name">Francisco Pereira-NenBIK</div>
-              <div class="role">🚴‍♀️ Fundador</div>
+              <div class="role">🚵‍♂️ Fundador</div>
               <div class="social-icons">
                 <a
                   href="https://www.instagram.com/nenbike.pi?igsh=MmN4anAxY2l5ZGZi"
+                  aria-label="Instagram de Francisco"
                   ><i class="fab fa-instagram"></i></a
-                ><a href="https://strava.app.link/gMAA8OW1K4b"
+                ><a
+                  href="https://strava.app.link/gMAA8OW1K4b"
+                  aria-label="Strava de Francisco"
                   ><i class="fab fa-strava"></i
                 ></a>
               </div>
@@ -585,15 +667,18 @@
           </div>
           <div class="col-4 col-sm-6 col-md-4 col-lg-3">
             <div class="participant-card">
-              <img src="mebro2.jpeg" alt="João Silva" class="avatar" />
+              <img src="mebro2.jpeg" alt="Marcelo" class="avatar" />
               <div class="name">Marcelo</div>
               <div class="role">🚵‍♂️ Membro desde 2012</div>
               <div class="role">Dowonloads</div>
               <div class="social-icons">
                 <a
                   href="https://www.instagram.com/marcelodownloads?igsh=MXdxNW54amhzMWdvZg=="
+                  aria-label="Instagram de Marcelo"
                   ><i class="fab fa-instagram"></i></a
-                ><a href="https://strava.app.link/N6m7Wre2K4b"
+                ><a
+                  href="https://strava.app.link/N6m7Wre2K4b"
+                  aria-label="Strava de Marcelo"
                   ><i class="fab fa-strava"></i
                 ></a>
               </div>
@@ -608,8 +693,11 @@
               <div class="social-icons">
                 <a
                   href="https://www.instagram.com/irlene_2ferreira?igsh=MTlqeTNkYWh2dHVobQ=="
+                  aria-label="Instagram de Irlene"
                   ><i class="fab fa-instagram"></i></a
-                ><a href="https://strava.app.link/q97F8Dj2K4b"
+                ><a
+                  href="https://strava.app.link/q97F8Dj2K4b"
+                  aria-label="Strava de Irlene"
                   ><i class="fab fa-strava"></i
                 ></a>
               </div>
@@ -617,15 +705,34 @@
           </div>
           <div class="col-4 col-sm-6 col-md-4 col-lg-3">
             <div class="participant-card">
-              <img src="luca1.jpeg" alt="jss" class="avatar" />
-              <div class="name">🚵‍♂️lucas Henrique</div>
+              <img src="luca1.jpeg" alt="Lucas Henrique" class="avatar" />
+              <div class="name">Lucas Henrique</div>
               <div class="role">Fotógrafo da turma</div>
-              <div class="role">ciclista desde 2012</div>
+              <div class="role">🚵‍♂️ ciclista desde 2012</div>
               <div class="social-icons">
                 <a
                   href="https://www.instagram.com/lucas_henriquemestre?igsh=MXJjZDg0bDRtd25mcw%3D%3D&utm_source=qr"
+                  aria-label="Instagram de Lucas"
                   ><i class="fab fa-instagram"></i></a
-                ><a href="https://strava.app.link/6R8XQI31K4b"
+                ><a
+                  href="https://strava.app.link/6R8XQI31K4b"
+                  aria-label="Strava de Lucas"
+                  ><i class="fab fa-strava"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="itano.jpeg" alt="Itano" class="avatar" />
+              <div class="name">Itano</div>
+              <div class="role">🚵‍♂️ Membro desde 2012</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/lucas_henriquemestre?igsh=MXJjZDg0bDRtd25mcw%3D%3D&utm_source=qr"
+                  aria-label="Instagram de Itano"
+                  ><i class="fab fa-instagram"></i></a
+                ><a href="#" aria-label="Strava de Itano (indisponível)"
                   ><i class="fab fa-strava"></i
                 ></a>
               </div>
@@ -635,12 +742,15 @@
             <div class="participant-card">
               <img src="idiam2.jpeg" alt="Idiamara" class="avatar" />
               <div class="name">Idiamara</div>
-              <div class="role">ciclista desde 2014</div>
+              <div class="role">🚵‍♂️ Ciclista desde 2014</div>
               <div class="social-icons">
                 <a
                   href="https://www.instagram.com/idiamaraferreira?igsh=MWRqdjhiOGJ6eWt0"
+                  aria-label="Instagram de Idiamara"
                   ><i class="fab fa-instagram"></i></a
-                ><a href=""><i class="fab fa-strava"></i></a>
+                ><a href="#" aria-label="Strava de Idiamara (indisponível)"
+                  ><i class="fab fa-strava"></i
+                ></a>
               </div>
             </div>
           </div>
@@ -727,7 +837,6 @@
                 data-lightbox
               />
             </div>
-
             <div class="col-6 col-md-4">
               <img
                 src="ft6.jpeg"
@@ -770,7 +879,6 @@
               <a href="#" aria-label="WhatsApp"
                 ><i class="fab fa-whatsapp"></i
               ></a>
-
               <a href="#" aria-label="Strava"><i class="fab fa-strava"></i></a>
             </div>
           </div>
@@ -788,7 +896,7 @@
       </div>
     </footer>
 
-    <!-- ===== BIBLIOTECAS JS (antes do script personalizado) ===== -->
+    <!-- ===== BIBLIOTECAS JS ===== -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
