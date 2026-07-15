@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecociclismo do Pedal · Comunidade</title>
+
+    <!-- Bibliotecas externas -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="logoo.jpeg"
+            alt="ecociclismo"
+            height="40"
+            class="d-inline-block align-middle me-2"
+            id="logoImg"
+          />
+          Eco<span style="color: #f9a825">ciclismo</span>
+        </a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          id="menuToggle"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="#origem"
+                ><i class="fas fa-leaf"></i> Origem</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#evento"
+                ><i class="fas fa-calendar-check"></i> Evento</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#participacoes"
+                ><i class="fas fa-trophy"></i> Participações</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#participantes"
+                ><i class="fas fa-users"></i> Ciclistas</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#galeria"
+                ><i class="fas fa-images"></i> Passeios</a
+              >
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a
+                class="nav-link btn btn-light text-dark px-4 rounded-pill fw-bold"
+                href="#evento"
+                style="background: var(--amber); color: #1a3d1a !important"
+              >
+                <i class="fas fa-bolt"></i> Participe
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== MODAL (para o logo) ===== -->
+    <div
+      class="modal fade modal-image-body"
+      id="imageModal"
+      tabindex="-1"
+      aria-hidden="true"
+      data-bs-backdrop="true"
+      data-bs-keyboard="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body p-0 text-center">
+            <img
+              src="logoo.jpeg"
+              alt="Ecociclismo ampliado"
+              class="img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="bike-icon"><i class="fas fa-bicycle"></i></div>
+      <div class="container text-center">
+        <div class="hero-badge">
+          <i class="fas fa-recycle me-2"></i> Ecociclismo desde 2012 Oficial
+        </div>
+        <h1>
+          Pedale por um<br /><span class="highlight">futuro mais verde</span>
+        </h1>
+        <p>
+          O Ecociclismo do Pedal une ciclistas apaixonados pela natureza.
+          Juntos, pedalamos por cidades mais sustentáveis e com menos carbono.
+        </p>
+        <a href="#evento" class="btn btn-hero"
+          ><i class="fas fa-arrow-right"></i> Próximo pedal</a
+        >
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="number" id="heroEventCount">14</span
+            ><span class="label">Eventos realizados</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">+280</span
+            ><span class="label">Ciclistas na rede</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">120k</span
+            ><span class="label">km pedalados juntos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ORIGEM ===== -->
+    <section id="origem">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 fade-up">
+            <span class="badge-eco mb-3"
+              ><i class="fas fa-seedling me-2"></i> Nossa história</span
+            >
+            <h2 class="section-title">
+              <span class="accent-line"></span> Onde tudo começou
+            </h2>
+            <p class="section-subtitle" style="margin-bottom: 24px">
+              Uma ideia simples que ganhou rodas e transformou vidas.
+            </p>
+            <div class="story-text">
+              <p>
+                Tudo começou em <strong>2012</strong>, num domingo ensolarado,
+                quando um grupo de 5 amigos decidiu trocar o carro pela
+                bicicleta para um passeio na serra. O que era um encontro casual
+                virou <strong>movimento</strong>.
+              </p>
+              <p>
+                A cada pedal, novas pessoas se juntavam. Percebemos que não
+                estávamos apenas nos exercitando — estávamos
+                <strong>cuidando do planeta</strong>, reduzindo emissões e
+                inspirando a cidade a repensar a mobilidade.
+              </p>
+              <p>
+                Hoje, somos uma comunidade vibrante que organiza pedais
+                ecológicos, oficinas de manutenção e ações de plantio de
+                árvores. Nosso lema:
+                <strong class="text-success"
+                  >"cada giro de pedal, um passo por um mundo melhor"</strong
+                >.
+              </p>
+            </div>
+            <div class="mt-4">
+              <div class="timeline-item">
+                <div class="dot"></div>
+                <div class="content">
+                  <h6>2012 · O primeiro pedal</h6>
+                  <p>
+                    5 amigos, 20 km, muitas risadas e a semente do movimento.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="dot amber"></div>
+                <div class="content">
+                  <h6>2020 · Expansão</h6>
+                  <p>
+                    Já éramos 50 ciclistas e realizamos o primeiro pedal
+                    noturno.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="dot"></div>
+                <div class="content">
+                  <h6>2025 · Comunidade consolidada</h6>
+                  <p>Mais de 300 membros, eventos mensais e parcerias</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 fade-up" style="transition-delay: 0.15s">
+            <div
+              class="card-glass"
+              style="padding: 0; overflow: hidden; border-radius: var(--radius)"
+            >
+              <div
+                style="
+                  background: linear-gradient(135deg, #1a4d1a, #2e7d32);
+                  padding: 40px 32px;
+                  color: #fff;
+                "
+              >
+                <i
+                  class="fas fa-quote-left"
+                  style="font-size: 2rem; opacity: 0.3; margin-bottom: 8px"
+                ></i>
+                <p
+                  style="
+                    font-size: 1.2rem;
+                    font-weight: 300;
+                    line-height: 1.7;
+                    font-style: italic;
+                  "
+                >
+                  "A bicicleta é a extensão da nossa vontade de cuidar do mundo.
+                  Cada pedalada é uma escolha pela vida."
+                </p>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                    margin-top: 16px;
+                  "
+                >
+                  <div
+                    style="
+                      width: 48px;
+                      height: 48px;
+                      border-radius: 50%;
+                      background: rgba(255, 255, 255, 0.15);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 1.4rem;
+                    "
+                  >
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div>
+                    <div style="font-weight: 700">Francisco Pereira</div>
+                    <div style="font-size: 0.8rem; opacity: 0.7">
+                      Fundador · Ecociclismo do Pedal
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 24px 28px; background: #fff">
+                <div style="display: flex; gap: 20px; flex-wrap: wrap">
+                  <div>
+                    <span
+                      style="
+                        font-size: 0.7rem;
+                        text-transform: uppercase;
+                        color: #6a7f6a;
+                        letter-spacing: 1px;
+                      "
+                      >Primeiro evento</span
+                    >
+                    <div style="font-weight: 700; color: var(--green-dark)">
+                      15/04/2012
+                    </div>
+                  </div>
+                  <div>
+                    <span
+                      style="
+                        font-size: 0.7rem;
+                        text-transform: uppercase;
+                        color: #6a7f6a;
+                        letter-spacing: 1px;
+                      "
+                      >Total de membros</span
+                    >
+                    <div style="font-weight: 700; color: var(--green-dark)">
+                      280+
+                    </div>
+                  </div>
+                  <div>
+                    <span
+                      style="
+                        font-size: 0.7rem;
+                        text-transform: uppercase;
+                        color: #6a7f6a;
+                        letter-spacing: 1px;
+                      "
+                      >destino</span
+                    >
+                    <div style="font-weight: 700; color: var(--green-dark)">
+                      Curralinhos PI
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EVENTO ===== -->
+    <section id="evento">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="badge-eco"
+            ><i class="fas fa-clock me-2"></i> Não perca!</span
+          >
+          <h2 class="section-title">
+            <span class="accent-line"></span> Próximo evento
+          </h2>
+          <p class="section-subtitle">
+            Junte-se a nós no próximo pedal ecológico. Traga sua bike, sua
+            garrafa e sua energia positiva!
+          </p>
+        </div>
+        <div
+          class="row justify-content-center fade-up"
+          style="transition-delay: 0.1s"
+        >
+          <div class="col-lg-10">
+            <div class="event-card">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-7">
+                  <div class="event-label">
+                    <i class="fas fa-flag-checkered me-1"></i> Evento oficial
+                  </div>
+                  <h3>🌿 Ecociclismo</h3>
+                  <div class="event-meta">
+                    <span><i class="fas fa-calendar-alt"></i> Junho, 2027</span>
+                    <span><i class="fas fa-clock"></i> 07:00 – </span>
+                    <span><i class="fas fa-map-pin"></i> Curaalinhos, PI</span>
+                    <span
+                      ><i class="fas fa-route"></i> 25 km · Nível moderado</span
+                    >
+                  </div>
+                  <p style="color: #3d553d; margin-bottom: 18px">
+                    Pedal aberto a todos os níveis. Teremos pontos de
+                    hidratação, oficina rápida de manutenção e uma ação de
+                    plantio de mudas nativas ao final do percurso.
+                  </p>
+                  <a
+                    href="#"
+                    class="btn btn-event inline-flex items-center gap-2 bg-green-700 hover:bg-green-900 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+                  >
+                    <i class="fas fa-bicycle"></i> Confirmar presença
+                  </a>
+                </div>
+                <div class="col-md-5">
+                  <div class="countdown" id="countdown">
+                    <div class="cd-item">
+                      <span class="cd-number" id="cdDays">00</span
+                      ><span class="cd-label">Dias</span>
+                    </div>
+                    <div class="cd-item">
+                      <span class="cd-number" id="cdHours">00</span
+                      ><span class="cd-label">Horas</span>
+                    </div>
+                    <div class="cd-item">
+                      <span class="cd-number" id="cdMinutes">00</span
+                      ><span class="cd-label">Min</span>
+                    </div>
+                    <div class="cd-item">
+                      <span class="cd-number" id="cdSeconds">00</span
+                      ><span class="cd-label">Seg</span>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      margin-top: 12px;
+                      font-size: 0.9rem;
+                      color: #4a5f4a;
+                      text-align: center;
+                    "
+                  >
+                    <i class="fas fa-hourglass-half me-1"></i> Faltam
+                    <span
+                      id="cdTotalDays"
+                      style="font-weight: 700; color: var(--green-dark)"
+                      >0</span
+                    >
+                    dias para o grande dia!
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARTICIPAÇÕES ===== -->
+    <section id="participacoes">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="badge-eco"
+            ><i class="fas fa-medal me-2"></i> Nossa jornada</span
+          >
+          <h2 class="section-title">
+            <span class="accent-line"></span> Eventos participados
+          </h2>
+          <p class="section-subtitle">
+            Cada número representa um encontro, uma pedalada e uma história
+            compartilhada por nossa comunidade.
+          </p>
+        </div>
+        <div
+          class="row justify-content-center fade-up"
+          style="transition-delay: 0.1s"
+        >
+          <div class="col-lg-8">
+            <div class="card-glass text-center" style="padding: 48px 32px">
+              <div class="counter-wrapper">
+                <div class="counter-number" id="eventCounter">
+                  0<span class="plus">+</span>
+                </div>
+                <div class="counter-label">
+                  <i
+                    class="fas fa-bicycle me-2"
+                    style="color: var(--green-primary)"
+                  ></i>
+                  eventos realizados
+                </div>
+                <div class="counter-sub">
+                  De pequenos encontros locais a grandes pedais temáticos, cada
+                  evento fortalece nossa missão ecológica.
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    gap: 20px 40px;
+                    margin-top: 28px;
+                    padding-top: 28px;
+                    border-top: 1px solid #e8f0e8;
+                  "
+                >
+                  <div>
+                    <span
+                      style="
+                        display: block;
+                        font-weight: 800;
+                        font-size: 1.6rem;
+                        color: var(--amber);
+                      "
+                      >12</span
+                    ><span style="font-size: 0.85rem; color: #4a5f4a"
+                      >Cidades diferentes</span
+                    >
+                  </div>
+                  <div>
+                    <span
+                      style="
+                        display: block;
+                        font-weight: 800;
+                        font-size: 1.6rem;
+                        color: var(--amber);
+                      "
+                      >280+</span
+                    ><span style="font-size: 0.85rem; color: #4a5f4a"
+                      >Ciclistas únicos</span
+                    >
+                  </div>
+                  <div>
+                    <span
+                      style="
+                        display: block;
+                        font-weight: 800;
+                        font-size: 1.6rem;
+                        color: var(--amber);
+                      "
+                      >+100</span
+                    ><span style="font-size: 0.85rem; color: #4a5f4a"
+                      >km percorridos</span
+                    >
+                  </div>
+                  <div>
+                    <span
+                      style="
+                        display: block;
+                        font-weight: 800;
+                        font-size: 1.6rem;
+                        color: var(--amber);
+                      "
+                      >340</span
+                    ><span style="font-size: 0.85rem; color: #4a5f4a"
+                      >Árvores plantadas</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5 g-4 fade-up" style="transition-delay: 0.2s">
+          <div class="col-md-4">
+            <div class="card-glass text-center">
+              <div class="icon-circle mx-auto"><i class="fas fa-tree"></i></div>
+              <h5 style="font-weight: 700; color: var(--green-dark)">
+                Pedal Verde
+              </h5>
+              <p style="color: #3d553d; font-size: 0.95rem; margin: 0">
+                Evento com foco em plantio de mudas e conscientização ambiental.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-glass text-center">
+              <div class="icon-circle mx-auto"><i class="fas fa-moon"></i></div>
+              <h5 style="font-weight: 700; color: var(--green-dark)">
+                Pedal Noturno
+              </h5>
+              <p style="color: #3d553d; font-size: 0.95rem; margin: 0">
+                Percursos iluminados pela lua, com paradas para contemplação.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-glass text-center">
+              <div class="icon-circle mx-auto">
+                <i class="fas fa-users"></i>
+              </div>
+              <h5 style="font-weight: 700; color: var(--green-dark)">
+                Pedal Comunitário
+              </h5>
+              <p style="color: #3d553d; font-size: 0.95rem; margin: 0">
+                Integração com moradores locais, promovendo mobilidade ativa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARTICIPANTES ===== -->
+    <section id="participantes">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="badge-eco"
+            ><i class="fas fa-user-friends me-2"></i> Nossa galera</span
+          >
+          <h2 class="section-title">
+            <span class="accent-line"></span> Nossos Ciclistas
+          </h2>
+          <p class="section-subtitle">
+            Conheça alguns dos apaixonados que fazem parte dessa pedalada rumo a
+            um futuro mais sustentável.
+          </p>
+        </div>
+        <div class="row g-3 fade-up" style="transition-delay: 0.1s">
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="membro2.jpeg" alt="Ana Costa" class="avatar" />
+              <div class="name">Francisco Pereira-NenBIK</div>
+              <div class="role">🚴‍♀️ Fundador</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/nenbike.pi?igsh=MmN4anAxY2l5ZGZi"
+                  ><i class="fab fa-instagram"></i></a
+                ><a href="https://strava.app.link/gMAA8OW1K4b"
+                  ><i class="fab fa-strava"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="mebro2.jpeg" alt="João Silva" class="avatar" />
+              <div class="name">Marcelo</div>
+              <div class="role">🚵‍♂️ Membro desde 2012</div>
+              <div class="role">Dowonloads</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/marcelodownloads?igsh=MXdxNW54amhzMWdvZg=="
+                  ><i class="fab fa-instagram"></i></a
+                ><a href="https://strava.app.link/N6m7Wre2K4b"
+                  ><i class="fab fa-strava"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="membro1.jpeg" alt="Irlene" class="avatar" />
+              <div class="name">Irlene</div>
+              <div class="role">🚵‍♂️ Membro desde 2012</div>
+              <div class="role">ciclista</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/irlene_2ferreira?igsh=MTlqeTNkYWh2dHVobQ=="
+                  ><i class="fab fa-instagram"></i></a
+                ><a href="https://strava.app.link/q97F8Dj2K4b"
+                  ><i class="fab fa-strava"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="luca1.jpeg" alt="jss" class="avatar" />
+              <div class="name">🚵‍♂️lucas Henrique</div>
+              <div class="role">Fotógrafo da turma</div>
+              <div class="role">ciclista desde 2012</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/lucas_henriquemestre?igsh=MXJjZDg0bDRtd25mcw%3D%3D&utm_source=qr"
+                  ><i class="fab fa-instagram"></i></a
+                ><a href="https://strava.app.link/6R8XQI31K4b"
+                  ><i class="fab fa-strava"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3">
+            <div class="participant-card">
+              <img src="idiam2.jpeg" alt="Idiamara" class="avatar" />
+              <div class="name">Idiamara</div>
+              <div class="role">ciclista desde 2014</div>
+              <div class="social-icons">
+                <a
+                  href="https://www.instagram.com/idiamaraferreira?igsh=MWRqdjhiOGJ6eWt0"
+                  ><i class="fab fa-instagram"></i></a
+                ><a href=""><i class="fab fa-strava"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 col-sm-6 col-md-4 col-lg-3"><!-- espaço --></div>
+        </div>
+        <div class="text-center mt-5 fade-up" style="transition-delay: 0.2s">
+          <a href="#" class="btn btn-event"
+            ><i class="fas fa-user-plus me-2"></i> Quero fazer parte</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALERIA ===== -->
+    <section id="galeria">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="badge-eco"
+            ><i class="fas fa-camera me-2"></i> Momentos</span
+          >
+          <h2 class="section-title">
+            <span class="accent-line"></span> Nossos Passeios
+          </h2>
+          <p class="section-subtitle">
+            Registros das pedaladas que já fizemos juntos — cada imagem conta
+            uma história de comunidade, natureza e amor pela bicicleta.
+          </p>
+        </div>
+        <div class="fade-up" style="transition-delay: 0.1s">
+          <div class="row g-3 photo-grid">
+            <div class="col-6 col-md-4">
+              <img
+                src="ft1.jpeg"
+                alt="Grupo pedalando na estrada"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft2.jpeg"
+                alt="Ciclistas em trilha"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft3.jpeg"
+                alt="Pessoas andando de bicicleta na cidade"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft4.jpeg"
+                alt="Ciclistas parados apreciando a paisagem"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft5.jpeg"
+                alt="Grupo de ciclistas sorrindo"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft8.jpeg"
+                alt="Grupo de ciclistas sorrindo"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+            <div class="col-6 col-md-4">
+              <img
+                src="ft7.jpeg"
+                alt="Grupo de ciclistas sorrindo"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+
+            <div class="col-6 col-md-4">
+              <img
+                src="ft6.jpeg"
+                alt="Bicicleta na natureza"
+                class="grid-img"
+                data-lightbox
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div id="lightbox">
+      <img id="lightbox-img" src="" alt="Ampliada" />
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center text-md-start">
+            <div class="footer-brand">
+              <i class="fas fa-bicycle"></i> Eco<span style="color: #f9a825"
+                >Ciclismo</span
+              >
+            </div>
+            <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 6px">
+              Pedalando por um planeta mais verde.
+            </p>
+          </div>
+          <div class="col-md-4 text-center">
+            <div class="social-links">
+              <a
+                href="https://www.instagram.com/ecociclismoofc?igsh=MW5vbmVkY2xzeDVtMg=="
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="WhatsApp"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+
+              <a href="#" aria-label="Strava"><i class="fab fa-strava"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 text-center text-md-end">
+            <span style="font-size: 0.85rem; opacity: 0.6"
+              ><i class="far fa-envelope me-1"></i> contato@ecopedal.com</span
+            >
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="text-center" style="font-size: 0.8rem; opacity: 0.5">
+          &copy; 2026 Ecociclismo · todos os direitos reservados.
+          <i class="" style="color: #f9a825"></i>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== BIBLIOTECAS JS (antes do script personalizado) ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
